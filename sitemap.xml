@@ -2,6 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>http://ayawaya2014.github.io/2026/389e6279/</loc>
+    
+    <lastmod>2026-12-05</lastmod>
+    
+  </url>
+  
+  <url>
     <loc>http://ayawaya2014.github.io/2026/6be3204d/</loc>
     
     <lastmod>2026-12-05</lastmod>
@@ -33,13 +40,6 @@
     <loc>http://ayawaya2014.github.io/2026/f5456fb2/</loc>
     
     <lastmod>2026-12-05</lastmod>
-    
-  </url>
-  
-  <url>
-    <loc>http://ayawaya2014.github.io/2026/389e6279/</loc>
-    
-    <lastmod>2026-12-02</lastmod>
     
   </url>
   
@@ -894,13 +894,6 @@
   
   <url>
     <loc>http://ayawaya2014.github.io/tags/Language/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://ayawaya2014.github.io/tags/society-stock/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
