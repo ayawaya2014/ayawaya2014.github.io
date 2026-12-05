@@ -8,7 +8,7 @@ tags:
   - Programming
   - Data
 categories:
-  - 实验教学 
+  - 教学 
   - 人工智能基础
 abbrlink: fa21b28d
 date: 2026-09-29 13:57:00
