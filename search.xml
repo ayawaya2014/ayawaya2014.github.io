@@ -952,7 +952,8 @@ B(t) = B_0+e*cos(w*t+\theta)</script><p>according to literature [1], [2].</p>
         <category>other</category>
       </categories>
       <tags>
-        <tag>society, living</tag>
+        <tag>society</tag>
+        <tag>living</tag>
       </tags>
   </entry>
   <entry>
@@ -1076,7 +1077,24 @@ B(t) = B_0+e*cos(w*t+\theta)</script><p>according to literature [1], [2].</p>
         <category>other</category>
       </categories>
       <tags>
-        <tag>society, stock</tag>
+        <tag>society</tag>
+        <tag>stock</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Assembly Language Experiment</title>
+    <url>/2026/f3e55004/</url>
+    <content><![CDATA[<p>For assembly language experimental environments on the Windows platform, the most fundamental and widely adopted solution is ‌DOSBox‌. For more advanced requirements, users may also utilize virtual machines (VM,VBox,Bochs,etc.) running DOS 5, 6, 7, Windows 95, or Windows 98, as well as enhanced emulators including ‌DOSBox-X‌ and ‌DOSBox Staging‌. It is essential to complete the full initial configuration process before conducting any experiments.<br><span id="more"></span><br>Other dedicated integrated environments are also available. Corresponding software environments are also available on Linux and macOS. On Linux and macOS, assembly language lab environments are mainly built on native toolchains—NASM or GAS as the assembler, ld or gcc as the linker, and GDB or LLDB as the debugger—while 16-bit DOS experiments rely on DOSBox and its variants such as DOSBox-X and DOSBox Staging; in addition, cross-platform tools like QEMU, Bochs, and RARS cover other architectures and full-system debugging needs.</p>
+]]></content>
+      <categories>
+        <category>教学</category>
+        <category>程序设计</category>
+      </categories>
+      <tags>
+        <tag>Study</tag>
+        <tag>Teaching</tag>
+        <tag>Improvement</tag>
+        <tag>Advancement</tag>
       </tags>
   </entry>
 </search>
