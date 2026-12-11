@@ -7,6 +7,7 @@ tags:
   - management
 categories:
   - 學習
+  - 社会
 ---
 
 非名山不留仙住，是真佛直说家常。
