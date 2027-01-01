@@ -9,8 +9,8 @@ categories:
 
 # About me
 
-<img src="/images/photo.lx.github.io.jpg" class="floatpic" width="300" height="360">
-My name is Xin Li. I am now a faculty member with College of Information Engineering, Shanghai Maritime University. I am interested in Computer Programming, Algorithms, Machine Learning, Operations Research, etc. 
+<!-- # <img src="/images/photo.lx.github.io.jpg" class="floatpic" width="300" height="360"> -->
+My name is Sam Lee. I am now an ordinary lecturer at a university in China. My research interests include Computer Programming, Algorithms, Machine Learning, Operations Research, etc. 
 <!-- ![photo_1](/images/photo.jpg) -->
 
 <!--and deep learning based algorithms, -->
